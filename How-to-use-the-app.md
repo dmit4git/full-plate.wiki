@@ -1,6 +1,4 @@
-# How to use the app
-
-## run on Linux
+# run on Linux
 To run it on Linux, you need to clone the repository, go to docker compose directory and start its containers:
 ```
 git clone https://github.com/dmit4git/full-plate.git
@@ -16,7 +14,7 @@ This will:
 Open it at [localhost](http://localhost).  
 Stop containers to shut it down: `docker compose --profile frontend --profile backend down`
 
-### TLS
+## TLS
 Letsencrypt [certbot](https://certbot.eff.org/) can be used to make new SSL certificate and periodically renew it.
   * run "frontend" service with nginx configured without ssl 
     * leave only one uncommented include directive `include /etc/nginx/conf.d/nginx.fullplate.nossl.conf.template;` in `nginx.conf`
@@ -38,7 +36,7 @@ Alternatively, you can create your own certificate authority and use it to make 
   * add your root certificate to your browser as certificate authority
     * go to "Privacy and security" [settings](chrome://settings/certificates) in Chrome, select "Authorities" tab, click import, select generated ca_root_cert.pem, check all options on the form
 
-## develop on Linux
+# develop on Linux
 [Install](https://learn.microsoft.com/en-us/dotnet/core/install/linux) .Net SDK locally to debug .Net code without dotnet container.
 
 For development, use `dev` profile with `docker compose`:  
