@@ -1,4 +1,4 @@
-# full-plate
+# Full-plate
 A self-hosted **full**stack project boiler**plate**.
 Demo available at [fullplate.dev](https://fullplate.dev/).
 
