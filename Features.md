@@ -13,3 +13,13 @@
 # To do
 * app data management system
 * multi-language support
+
+# Tech stack
+* React frontend, because it is most used ([stateofjs.com](https://2022.stateofjs.com/en-US/libraries/front-end-frameworks/)) and has the largest community
+* .Net Core 8.0 backend, because its performance is top tier ([techempower.com](https://www.techempower.com/benchmarks/#section=data-r21)) and it has one of the largest communities
+* PostgreSQL database
+* Nginx web server / reverse proxy
+* Keycloak identity and access management system
+* Graylog centralized log management system
+* Prometheus+Grafana centralized health metrics management system
+* Portainer docker containers management
