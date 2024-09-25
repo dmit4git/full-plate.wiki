@@ -13,11 +13,11 @@ User can sign in into the App, Graylog, Grafana and Portainer with Keycloak acco
   * [Portainer](https://www.portainer.io/) ([containers.fullplate.dev](https://containers.fullplate.dev/)) is used for management of docker containers
 * themes: user can choose from variety of themes
 
-## todo:
-app data management system
-multi-language support
+### todo:
+* app data management system
+* multi-language support
 
-# Wiki pages of the tech stack
+## Wiki pages of the tech stack
 * React frontend, because it is most used ([stateofjs.com](https://2022.stateofjs.com/en-US/libraries/front-end-frameworks/)) and has the largest community
 * .Net Core 8.0 backend, because its performance is top tier ([techempower.com](https://www.techempower.com/benchmarks/#section=data-r21)) and it has one of the largest communities
 * PostgreSQL database
