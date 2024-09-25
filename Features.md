@@ -19,7 +19,7 @@
 * .Net Core 8.0 backend, because its performance is top tier ([techempower.com](https://www.techempower.com/benchmarks/#section=data-r21)) and it has one of the largest communities
 * PostgreSQL database
 * Nginx web server / reverse proxy
-* Keycloak identity and access management system
-* Graylog centralized log management system
-* Prometheus+Grafana centralized health metrics management system
-* Portainer docker containers management
+* [Keycloak](https://github.com/dmit4git/full-plate/wiki/Configuration-of-other-apps-from-the-stack#keycloak) for identity and access management system
+* [Graylog](https://github.com/dmit4git/full-plate/wiki/Configuration-of-other-apps-from-the-stack#graylog) for centralized log management system
+* [Prometheus+Grafana](https://github.com/dmit4git/full-plate/wiki/Configuration-of-other-apps-from-the-stack#prometheus--grafana) for centralized health metrics management system
+* [Portainer](https://github.com/dmit4git/full-plate/wiki/Configuration-of-other-apps-from-the-stack#portainer) for docker containers management
