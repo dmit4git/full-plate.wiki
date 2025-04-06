@@ -149,7 +149,7 @@ To make Keycloak set roles on id token, configure grafana client role mapper sim
 
 # Portainer
 Portainer is used for docker containers management.  
-Setup [edge agent](https://docs.portainer.io/advanced/edge-agent) for remote docker environment, set environment variables for [portainer-agent-service](https://github.com/dmit4git/full-plate/blob/8877aba317a3ea602b55111df49a6d1a53a78071/compose/aws-front-docker-compose.yml#L86):
+Setup [agent](https://docs.portainer.io/admin/environments/add/docker/agent) or [edge agent](https://docs.portainer.io/advanced/edge-agent) for remote docker environment, set environment variables for [portainer-agent-service](https://github.com/dmit4git/full-plate/blob/8877aba317a3ea602b55111df49a6d1a53a78071/compose/aws-front-docker-compose.yml#L86):
 * `FP_PORTAINER_AGENT_EDGE_ID` for `EDGE_ID`
 * `FP_PORTAINER_AGENT_EDGE_KEY` for `EDGE_KEY`
 
